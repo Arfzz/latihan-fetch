@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Kebun Raya Bogor",
+        "jenis": "Ruang Terbuka Hijau",
+        "keterangan": "Kawasan konservasi tumbuhan di pusat Kota Bogor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7995, -6.5990]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Sekolah Vokasi IPB",
+        "jenis": "Pendidikan",
+        "keterangan": "Kampus SV IPB Cilibende"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8072, -6.5895]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Alun-Alun Kota Bogor",
+        "jenis": "Ruang Publik",
+        "keterangan": "Ruang terbuka publik dekat Stasiun Bogor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7918, -6.5952]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Stasiun Bogor",
+        "jenis": "Transportasi",
+        "keterangan": "Stasiun KRL Commuter Line Kota Bogor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7902, -6.5956]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Botani Square",
+        "jenis": "Komersial",
+        "keterangan": "Pusat perbelanjaan dekat Baranangsiang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8065, -6.6012]
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Kawasan Kebun Raya Bogor",
+        "jenis": "Konservasi",
+        "luas_ha": 87
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [106.7945, -6.5950],
+            [106.8035, -6.5950],
+            [106.8050, -6.6035],
+            [106.7955, -6.6035],
+            [106.7945, -6.5950]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Kawasan Sekolah Vokasi IPB",
+        "jenis": "Pendidikan",
+        "luas_ha": 12
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [106.8040, -6.5870],
+            [106.8105, -6.5870],
+            [106.8105, -6.5920],
+            [106.8040, -6.5920],
+            [106.8040, -6.5870]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Kawasan Alun-Alun dan Stasiun Bogor",
+        "jenis": "Ruang Publik",
+        "luas_ha": 18
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [106.7885, -6.5930],
+            [106.7940, -6.5930],
+            [106.7940, -6.5975],
+            [106.7885, -6.5975],
+            [106.7885, -6.5930]
+          ]
+        ]
+      }
+    }
+  ]
+}
